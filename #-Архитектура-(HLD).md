@@ -1,6 +1,6 @@
 ## High-Level Design диаграмма
 
-<img width="850" height="400" alt="image" src="https://github.com/user-attachments/assets/099af2ed-73f0-4a00-8781-10c55f1ff65d" />
+<img width="890" height="400" alt="image" src="https://github.com/user-attachments/assets/099af2ed-73f0-4a00-8781-10c55f1ff65d" />
 
 ## Описание компонентов системы
 
