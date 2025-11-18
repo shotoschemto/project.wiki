@@ -1,6 +1,8 @@
 ## High-Level Design диаграмма
 
 ![Architecture Diagram](/attachments/horizontal_platform_architecture.png)
+<img width="2003" height="791" alt="image" src="https://github.com/user-attachments/assets/099af2ed-73f0-4a00-8781-10c55f1ff65d" />
+
 
 ## Описание компонентов системы
 
